@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Santhana Kumar Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    :root {
+      --accent: #2563eb;
+      --accent2: #16a34a;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+      color: #0f172a;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: #475569;
+      font-size: 18px;
+    }
+
+    .btn {
+      margin: 10px;
+      padding: 12px 24px;
+      background: linear-gradient(135deg, #2563eb, #3b82f6);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-weight: 500;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(37,99,235,0.3);
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #e2e8f0;
+      padding: 25px;
+      margin: 20px 0;
+      border-radius: 16px;
+      transition: all 0.3s ease;
+      opacity: 0;
+      transform: translateY(40px);
+    }
+
+    .card.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    h2 {
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+      color: #334155;
+    }
+
+    .skills div {
+      margin-bottom: 15px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #e2e8f0;
+      padding: 8px 12px;
+      border-radius: 20px;
+      font-size: 14px;
+      margin-bottom: 5px;
+    }
+
+    .skills p {
+      color: #64748b;
+      margin: 5px 0 0 0;
+      font-size: 14px;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      text-align: center;
+      flex-wrap: wrap;
+    }
+
+    .stat h3 {
+      font-size: 28px;
+      color: var(--accent2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #64748b;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="hero">
+  <h1>Santhana Kumar</h1>
+  <p>Regional APAC Data Center Manager</p>
+
+  <a href="mailto:ssanthanam242@gmail.com">
+    <button class="btn">Contact</button>
+  </a>
+
+  <a href="https://linkedin.com/in/https://www.linkedin.com/in/santhana-kumar-02876617b/" target="_blank">
+    <button class="btn">LinkedIn</button>
+  </a>
+
+  <a href="resume.pdf" download>
+    <button class="btn">Download Resume</button>
+  </a>
+
+  <p style="margin-top:10px; color:#64748b;">
+    Open to opportunities • Based in APAC
+  </p>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h2>About</h2>
+    <p>
+      Dynamic APAC Data Center Manager with experience in large-scale infrastructure,
+      cross-regional operations, and high-availability systems. Known for driving
+      operational excellence, cost optimization, and strategic improvements across
+      mission-critical environments.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Why Hire Me</h2>
+    <ul>
+      <li>Proven track record in managing mission-critical data centers</li>
+      <li>Strong ownership mindset with focus on uptime and efficiency</li>
+      <li>Experience leading cross-regional teams in APAC</li>
+      <li>Skilled in cost optimization and automation</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Key Impact</h2>
+    <div class="stats">
+      <div class="stat">
+        <h3>$35K+</h3>
+        <p>Cost Savings</p>
+      </div>
+      <div class="stat">
+        <h3>24/7</h3>
+        <p>Operations Managed</p>
+      </div>
+      <div class="stat">
+        <h3>APAC</h3>
+        <p>Regional Leadership</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Experience</h2>
+
+    <p><b>Nokia – Regional APAC Data Center Manager (2023–Present)</b></p>
+    <ul>
+      <li>Managed cross-functional teams across APAC</li>
+      <li>Delivered cost savings of $35K+</li>
+      <li>Led vendor and stakeholder management</li>
+    </ul>
+
+    <p><b>Nokia – India Data Center Manager</b></p>
+    <ul>
+      <li>Ensured 24/7 uptime operations</li>
+      <li>Built KPI dashboards using Power BI</li>
+      <li>Led vendor teams including HCL & Wipro</li>
+    </ul>
+
+    <p><b>Nokia – Associate / GET</b></p>
+    <ul>
+      <li>Supported operations and project execution</li>
+      <li>Conducted data analysis for optimization</li>
+    </ul>
+
+  </div>
+
+  <div class="card">
+    <h2>Skills</h2>
+
+    <div class="skills">
+      <div>
+        <span>Data Center Operations</span>
+        <p>Managing uptime, SLAs, and critical infrastructure performance.</p>
+      </div>
+
+      <div>
+        <span>IT Infrastructure</span>
+        <p>Handling servers, networking, and lifecycle management.</p>
+      </div>
+
+      <div>
+        <span>Disaster Recovery</span>
+        <p>Ensuring business continuity and failover strategies.</p>
+      </div>
+
+      <div>
+        <span>Power BI & Monitoring</span>
+        <p>Building dashboards and tracking KPIs.</p>
+      </div>
+
+      <div>
+        <span>Incident Management</span>
+        <p>Resolving outages using RCA and ITIL frameworks.</p>
+      </div>
+
+      <div>
+        <span>Automation</span>
+        <p>Improving operational efficiency through automation.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="card">
+    <h2>Certifications</h2>
+    <p>Certified Data Centre Professional (CDCP)</p>
+    <p>GCP Cloud Engineer</p>
+  </div>
+
+  <div class="card">
+    <h2>Leadership & Activities</h2>
+    <ul>
+      <li>President – Community Development Club</li>
+      <li>Emergency Response Team – Nokia</li>
+      <li>Volunteer – Blue Cross of India</li>
+    </ul>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Santhana Kumar
+</footer>
+
+<script>
+  const cards = document.querySelectorAll('.card');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  });
+
+  cards.forEach(card => observer.observe(card));
+</script>
+
+</body>
+</html>
